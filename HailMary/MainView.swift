@@ -28,6 +28,7 @@ struct MainView: View {
                     Label("Meal Plans", systemImage: "calendar")
                 }
         }
+        .tint(Color("SageGreen"))
     }
 }
 

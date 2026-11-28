@@ -29,6 +29,7 @@ struct MealPlanListView: View {
                                 VStack(alignment: .leading, spacing: 6) {
                                     Text(plan.name)
                                         .font(.headline)
+                                        .foregroundStyle(Color("Text"))
 
                                     Text(plan.daysSummary)
                                         .font(.subheadline)
@@ -36,15 +37,19 @@ struct MealPlanListView: View {
 
                                     Text("\(plan.totalDays) \(plan.totalDays == 1 ? "day" : "days") • \(plan.totalMeals) \(plan.totalMeals == 1 ? "meal" : "meals")")
                                         .font(.caption)
-                                        .foregroundStyle(Color.accentColor)
+                                        .foregroundStyle(Color("SageGreen"))
                                 }
                                 .padding(.vertical, 4)
                             }
+                            .listRowBackground(Color.white)
                         }
                         .onDelete(perform: viewModel.deleteMealPlan)
                     }
+                    .scrollContentBackground(.hidden)
+                    .contentMargins(.top, 14, for: .scrollContent)
                 }
             }
+            .background(Color("Background").ignoresSafeArea())
             .navigationTitle("Meal Plans")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -52,6 +57,11 @@ struct MealPlanListView: View {
                         viewModel.isShowingNewMealPlanSheet = true
                     } label: {
                         Image(systemName: "plus")
+                            .font(.system(size: 20, weight: .medium))
+                            .foregroundStyle(Color.white)
+                            .frame(width: 42, height: 42)
+                            .background(Color("SageGreen"))
+                            .clipShape(Circle())
                     }
                 }
             }
@@ -75,9 +85,11 @@ private struct MealPlanDetailView: View {
                         HStack(spacing: 12) {
                             Text(meal.type.rawValue)
                                 .fontWeight(.medium)
+                                .foregroundStyle(Color("Text"))
                                 .frame(width: 85, alignment: .leading)
 
                             TextField("Enter recipe name", text: $meal.recipeName)
+                                .foregroundStyle(Color("Text"))
                         }
                     }
                 } header: {
@@ -85,10 +97,13 @@ private struct MealPlanDetailView: View {
                         Text(schedule.day.fullName)
                         Spacer()
                         Text("\(schedule.mealCount) \(schedule.mealCount == 1 ? "meal" : "meals")")
+                            .foregroundStyle(Color("SageGreen"))
                     }
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color("Background"))
         .navigationTitle(plan.name)
     }
 }

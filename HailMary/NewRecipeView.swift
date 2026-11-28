@@ -29,54 +29,78 @@ struct NewRecipeView: View {
         NavigationStack {
             Form {
                 // Title field
-                TextField("Title", text: $viewModel.title)
-                
+                Section {
+                    TextField("Enter recipe name", text: $viewModel.title)
+                        .foregroundStyle(Color("Text"))
+                        .listRowBackground(Color.white)
+                } header: {
+                    Text("Recipe Title")
+                        .padding(.top, 10)
+                }
+                                
                 // Ingredients fields
                 Section("Ingredients") {
                     ForEach(viewModel.ingredients.indices, id: \.self) { index in
-                    TextField("Ingredient", text: $viewModel.ingredients[index])
-							.focused($focusedField, equals: .ingredient(index))
+                        TextField("Ingredient", text: $viewModel.ingredients[index])
+                            .focused($focusedField, equals: .ingredient(index))
+                            .foregroundStyle(Color("Text"))
+                            .listRowBackground(Color.white)
                     }
                     .onDelete { offsets in viewModel.ingredients.remove(atOffsets: offsets)
                     }
-                                    
+                    
                     Button {
                         viewModel.ingredients.append("")
-						let newIndex = viewModel.ingredients.count - 1
-						DispatchQueue.main.async {
-							focusedField = .ingredient(newIndex)
-						}
-					} label: {
-					Label("Add Ingredient", systemImage: "plus.circle")
-					}
-				}
-                               
+                        let newIndex = viewModel.ingredients.count - 1
+                        DispatchQueue.main.async {
+                            focusedField = .ingredient(newIndex)
+                        }
+                    } label: {
+                        Label("Add Ingredient", systemImage: "plus.circle")
+                            .foregroundStyle(Color("Text"))
+                            .frame(maxWidth: .infinity, alignment: .center)
+                    }
+                    .listRowBackground(Color("Buttons"))
+                }
+                
                 // Instructions fields
                 Section("Instructions") {
                     ForEach(viewModel.instructions.indices, id: \.self) { index in
                         TextField("Step", text: $viewModel.instructions[index])
-							.focused($focusedField, equals: .step(index))
-                        }
-                        .onDelete { offsets in
-                            viewModel.instructions.remove(atOffsets: offsets)
-                        }
-                                    
+                            .focused($focusedField, equals: .step(index))
+                            .foregroundStyle(Color("Text"))
+                            .listRowBackground(Color.white)
+                    }
+                    .onDelete { offsets in
+                        viewModel.instructions.remove(atOffsets: offsets)
+                    }
+                    
                     Button {
                         viewModel.instructions.append("")
-						let newIndex = viewModel.instructions.count - 1
-						DispatchQueue.main.async {
-							focusedField = .step(newIndex)
-						}
-					} label: {
-                    Label("Add Step", systemImage: "plus.circle")
-					}
-				}
+                        let newIndex = viewModel.instructions.count - 1
+                        DispatchQueue.main.async {
+                            focusedField = .step(newIndex)
+                        }
+                    } label: {
+                        Label("Add Step", systemImage: "plus.circle")
+                            .foregroundStyle(Color("Text"))
+                            .frame(maxWidth: .infinity, alignment: .center)
+                    }
+                    .listRowBackground(Color("Buttons"))
+                }
                 
                 // Notes
-                TextField("Notes", text: $viewModel.notes)
+                Section("Notes") {
+                    TextField("Add notes...", text: $viewModel.notes)
+                        .foregroundStyle(Color("Text"))
+                        .listRowBackground(Color.white)
+                }
             }
             // Title for screen editing or adding new
+            .scrollContentBackground(.hidden)
+            .background(Color("Background"))
             .navigationTitle(viewModel.isEditing ? "Edit Recipe" : "Add New Recipe")
+            .tint(Color("SageGreen"))
             // Buttons at top for cancel or save
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -91,6 +115,9 @@ struct NewRecipeView: View {
                         viewModel.save(modelContext: modelContext)
                         dismiss()
                     }
+                    .buttonStyle(.glassProminent)
+                    .tint(Color("SageGreen"))
+                    .foregroundStyle(Color.white)
                     .disabled(!viewModel.canSave) // Save button disabled if title is blank
                 }
             }

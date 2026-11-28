@@ -18,26 +18,39 @@ struct RecipeDetailView: View {
 			Section("Ingredients") {
 				ForEach(recipe.ingredients, id: \.self) { ingredient in
 					Text(ingredient)
+                        .foregroundStyle(Color("Text"))
 				}
 			}
 
 			Section("Instructions") {
 				ForEach(Array(recipe.instructions.enumerated()), id: \.offset) { index, step in
 					HStack(alignment: .top) {
-						Text("\(index + 1).").bold()
-						Text(step)
+						Text("\(index + 1) ")
+                            .foregroundStyle(Color("Text"))
+                            .frame(width: 28, height: 28)
+                            .background(Color("Buttons"))
+                            .clipShape(Circle())
+                        
+                        Text(step)
+                            .foregroundStyle(Color("Text"))
 					}
+                    .listRowSeparator(.hidden)
 				}
 			}
+            .listRowBackground(Color.white)
 
 			if !recipe.notes.isEmpty {
 				Section("Notes") {
 					Text(recipe.notes)
+                        .foregroundStyle(Color("Text"))
 				}
+                .listRowBackground(Color.white)
 			}
 		}
+        .scrollContentBackground(.hidden)
+        .background(Color("Background"))
 		.navigationTitle(recipe.title)
-        
+        .navigationBarTitleDisplayMode(.large)
         .toolbar {
             Button("Edit") { showEditing = true }
         }
