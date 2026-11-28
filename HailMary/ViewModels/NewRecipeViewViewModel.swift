@@ -14,11 +14,14 @@ class NewRecipeViewViewModel: ObservableObject {
     @Published var ingredients = [""]
     @Published var instructions = [""]
     @Published var notes = ""
-    @Published var showAlert = false
     
     private var recipeToEdit: Recipe?
     
     var isEditing: Bool { recipeToEdit != nil }
+    
+    private var normalizedTitle: String {
+        title.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
     
     // Allow for editing a recipe using existing data
     init(recipe: Recipe? = nil) {
@@ -32,24 +35,31 @@ class NewRecipeViewViewModel: ObservableObject {
     }
     
     func save(modelContext: ModelContext) {
+        guard canSave else { return }
+        
         // Convert multiline strings to arrays
-        let cleanedIngredients = ingredients.map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
-        let cleanedInstructions = instructions.map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
+        let cleanedIngredients = ingredients
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+        let cleanedInstructions = instructions
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+        let cleanedNotes = notes.trimmingCharacters(in: .whitespacesAndNewlines)
         
         // Either edit existing recipe or add new one
         if let recipe = recipeToEdit {
             // Edit existing
-            recipe.title = title
+            recipe.title = normalizedTitle
             recipe.ingredients = cleanedIngredients
             recipe.instructions = cleanedInstructions
-            recipe.notes = notes
+            recipe.notes = cleanedNotes
         } else {
             // Create new Recipe object
             let newRecipe = Recipe(
-                title: title,
+                title: normalizedTitle,
                 ingredients: cleanedIngredients,
                 instructions: cleanedInstructions,
-                notes: notes,
+                notes: cleanedNotes,
                 image: ""
             )
             modelContext.insert(newRecipe)
@@ -58,12 +68,6 @@ class NewRecipeViewViewModel: ObservableObject {
     
     // Check if title is not empty
     var canSave: Bool {
-        guard !title.trimmingCharacters(in: .whitespaces).isEmpty else {
-            return false
-        }
-        return true
-    }
-    
-    func cancel() {
+        !normalizedTitle.isEmpty
     }
 }

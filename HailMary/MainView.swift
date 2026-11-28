@@ -5,11 +5,9 @@
 //  Created by Emily Flowers on 10/4/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 
 struct MainView: View {
-   // @StateObject var viewModel = MainViewViewModel()
-    
     var body : some View {
         // Navigation bar at bottom of screen
         TabView {

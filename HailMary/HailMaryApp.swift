@@ -5,7 +5,7 @@
 //  Created by Robert Montgomery on 9/28/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 import SwiftData
 
 @main

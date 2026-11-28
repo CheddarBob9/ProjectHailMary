@@ -5,7 +5,7 @@
 //  Created by Robert Montgomery on 10/27/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 import SwiftData
 
 struct RecipeDetailView: View {

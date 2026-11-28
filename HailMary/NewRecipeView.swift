@@ -5,7 +5,7 @@
 //  Created by Emily Flowers on 10/4/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 import SwiftData
 
 struct NewRecipeView: View {
@@ -13,7 +13,6 @@ struct NewRecipeView: View {
     @Binding var newRecipePresented: Bool
     @Environment(\.dismiss) var dismiss
     @Environment(\.modelContext) private var modelContext
-    @State private var name: String = ""
 	
 	enum Field: Hashable {
 		case ingredient(Int)
@@ -75,9 +74,6 @@ struct NewRecipeView: View {
                 
                 // Notes
                 TextField("Notes", text: $viewModel.notes)
-                
-                // Add Photo
-                Button("Add Photo") {} // Need to add functionality
             }
             // Title for screen editing or adding new
             .navigationTitle(viewModel.isEditing ? "Edit Recipe" : "Add New Recipe")

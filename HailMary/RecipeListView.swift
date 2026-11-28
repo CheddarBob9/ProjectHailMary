@@ -5,7 +5,7 @@
 //  Created by Emily Flowers on 10/4/26.
 //
 
-import SwiftUI
+internal import SwiftUI
 import SwiftData
 
 struct RecipeListView: View {
@@ -43,11 +43,6 @@ struct RecipeListView: View {
             }
             .sheet(isPresented: $viewModel.showingNewRecipeView) {
                 NewRecipeView(newRecipePresented: $viewModel.showingNewRecipeView)
-            }
-            .navigationTitle("Recipes")
-            .sheet(isPresented: $viewModel.showingNewRecipeView) {
-                NewRecipeView(newRecipePresented:
-                                $viewModel.showingNewRecipeView)
             }
         }
     }
