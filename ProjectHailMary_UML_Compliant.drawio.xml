@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Gemini">
+  <diagram id="ProjectHailMaryUML_Compliant" name="SE Project UML (Compliant)">
+    <mxGraphModel dx="1568" dy="1046" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mc_2" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;SwiftData&gt;&gt; ModelContext" vertex="1">
+          <mxGeometry height="106" width="230" x="40" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="mc_a_empty_3" parent="mc_2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="18" width="230" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="mc_div_4" parent="mc_2" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="230" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="mc_m_5" parent="mc_2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ insert(_ model: Recipe): Void" vertex="1">
+          <mxGeometry height="22" width="230" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="mc_m_6" parent="mc_2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ delete(_ model: Recipe): Void" vertex="1">
+          <mxGeometry height="22" width="230" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;SwiftData @Model&gt;&gt; Recipe" vertex="1">
+          <mxGeometry height="176" width="430" x="440" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_a_8" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ title: String" vertex="1">
+          <mxGeometry height="22" width="430" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_a_9" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ ingredients: [String]" vertex="1">
+          <mxGeometry height="22" width="430" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_a_10" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ instructions: [String]" vertex="1">
+          <mxGeometry height="22" width="430" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_a_11" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ notes: String" vertex="1">
+          <mxGeometry height="22" width="430" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_a_12" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ image: String" vertex="1">
+          <mxGeometry height="22" width="430" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_div_13" parent="recipe_7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="430" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_m_14" parent="recipe_7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ init(title: String, ingredients: [String], instructions: [String], notes: String, image: String)" vertex="1">
+          <mxGeometry height="22" width="430" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="note_15" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fontSize=11;" value="Persistence &amp; Model Alignment: • Recipe is persisted in SwiftData (ModelContext). • Recipe.image is stored on the model (default &quot;&quot;) and not rendered in HomeView or RecipeListView. • MealPlan, DayMealSchedule, and Meal are in-memory Codable structs managed by MealPlanListViewViewModel." vertex="1">
+          <mxGeometry height="130" width="430" x="1080" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_16" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;ObservableObject&gt;&gt; MealPlanListViewViewModel" vertex="1">
+          <mxGeometry height="132" width="320" x="40" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_a_17" parent="mplvm_16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ mealPlans: [MealPlan]" vertex="1">
+          <mxGeometry height="22" width="320" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_a_18" parent="mplvm_16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ isShowingNewMealPlanSheet: Bool" vertex="1">
+          <mxGeometry height="22" width="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_div_19" parent="mplvm_16" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="320" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_m_20" parent="mplvm_16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addMealPlan(_ plan: MealPlan): Void" vertex="1">
+          <mxGeometry height="22" width="320" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="mplvm_m_21" parent="mplvm_16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ deleteMealPlan(at offsets: IndexSet): Void" vertex="1">
+          <mxGeometry height="22" width="320" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;ObservableObject&gt;&gt; NewMealPlanViewViewModel" vertex="1">
+          <mxGeometry height="374" width="430" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_23" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ planName: String" vertex="1">
+          <mxGeometry height="22" width="430" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_24" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ selectedDays: Set&lt;DayOfWeek&gt;" vertex="1">
+          <mxGeometry height="22" width="430" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_25" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ selectedMealsByDay: [DayOfWeek: Set&lt;MealType&gt;]" vertex="1">
+          <mxGeometry height="22" width="430" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_26" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ recipeNamesByDay: [DayOfWeek: [MealType: String]]" vertex="1">
+          <mxGeometry height="22" width="430" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_27" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ sortedSelectedDays: [DayOfWeek]" vertex="1">
+          <mxGeometry height="22" width="430" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_28" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ canSave: Bool" vertex="1">
+          <mxGeometry height="22" width="430" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_a_29" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ totalSelectedMeals: Int" vertex="1">
+          <mxGeometry height="22" width="430" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_div_30" parent="nmpvm_22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="430" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_31" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ isDaySelected(_ day: DayOfWeek): Bool" vertex="1">
+          <mxGeometry height="22" width="430" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_32" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ toggleDay(_ day: DayOfWeek): Void" vertex="1">
+          <mxGeometry height="22" width="430" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_33" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ isMealSelected(_ type: MealType, for day: DayOfWeek): Bool" vertex="1">
+          <mxGeometry height="22" width="430" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_34" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ toggleMeal(_ type: MealType, for day: DayOfWeek): Void" vertex="1">
+          <mxGeometry height="22" width="430" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_35" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ enabledMeals(for day: DayOfWeek): [MealType]" vertex="1">
+          <mxGeometry height="22" width="430" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_36" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ mealCount(for day: DayOfWeek): Int" vertex="1">
+          <mxGeometry height="22" width="430" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_37" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ recipeNameBinding(for type: MealType, on day: DayOfWeek): Binding&lt;String&gt;" vertex="1">
+          <mxGeometry height="22" width="430" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nmpvm_m_38" parent="nmpvm_22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ buildMealPlan(): MealPlan" vertex="1">
+          <mxGeometry height="22" width="430" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_39" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;struct, Identifiable, Codable, Hashable&gt;&gt; MealPlan" vertex="1">
+          <mxGeometry height="220" width="390" x="550" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_40" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ id: UUID" vertex="1">
+          <mxGeometry height="22" width="390" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_41" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ name: String" vertex="1">
+          <mxGeometry height="22" width="390" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_42" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ createdAt: Date" vertex="1">
+          <mxGeometry height="22" width="390" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_43" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ schedules: [DayMealSchedule]" vertex="1">
+          <mxGeometry height="22" width="390" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_44" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ totalDays: Int" vertex="1">
+          <mxGeometry height="22" width="390" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_45" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ totalMeals: Int" vertex="1">
+          <mxGeometry height="22" width="390" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_a_46" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ daysSummary: String" vertex="1">
+          <mxGeometry height="22" width="390" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_div_47" parent="mealplan_39" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="390" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="mealplan_m_48" parent="mealplan_39" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ init(id: UUID, name: String, createdAt: Date, schedules: [DayMealSchedule])" vertex="1">
+          <mxGeometry height="22" width="390" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_49" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;struct, Identifiable, Codable, Hashable&gt;&gt; DayMealSchedule" vertex="1">
+          <mxGeometry height="172" width="250" x="1010" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_a_50" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ id: DayOfWeek" vertex="1">
+          <mxGeometry height="22" width="250" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_a_51" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ day: DayOfWeek" vertex="1">
+          <mxGeometry height="22" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_a_52" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ meals: [Meal]" vertex="1">
+          <mxGeometry height="22" width="250" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_a_53" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ mealCount: Int" vertex="1">
+          <mxGeometry height="22" width="250" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_a_54" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ mealSummary: String" vertex="1">
+          <mxGeometry height="22" width="250" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_div_55" parent="dms_49" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="250" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="dms_m_empty_56" parent="dms_49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="18" width="250" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_57" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;struct, Identifiable, Codable, Hashable&gt;&gt; Meal" vertex="1">
+          <mxGeometry height="132" width="250" x="1310" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_a_58" parent="meal_57" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ id: UUID" vertex="1">
+          <mxGeometry height="22" width="250" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_a_59" parent="meal_57" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ type: MealType" vertex="1">
+          <mxGeometry height="22" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_a_60" parent="meal_57" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ recipeName: String" vertex="1">
+          <mxGeometry height="22" width="250" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_div_61" parent="meal_57" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="250" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="meal_m_62" parent="meal_57" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ init(id: UUID, type: MealType, recipeName: String)" vertex="1">
+          <mxGeometry height="22" width="250" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_63" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;enumeration, Int&gt;&gt; DayOfWeek" vertex="1">
+          <mxGeometry height="304" width="250" x="1010" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_64" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="sunday = 1" vertex="1">
+          <mxGeometry height="22" width="250" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_65" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="monday" vertex="1">
+          <mxGeometry height="22" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_66" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="tuesday" vertex="1">
+          <mxGeometry height="22" width="250" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_67" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="wednesday" vertex="1">
+          <mxGeometry height="22" width="250" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_68" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="thursday" vertex="1">
+          <mxGeometry height="22" width="250" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_69" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="friday" vertex="1">
+          <mxGeometry height="22" width="250" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_70" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="saturday" vertex="1">
+          <mxGeometry height="22" width="250" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_71" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ id: Int" vertex="1">
+          <mxGeometry height="22" width="250" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_72" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ fullName: String" vertex="1">
+          <mxGeometry height="22" width="250" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_73" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ shortName: String" vertex="1">
+          <mxGeometry height="22" width="250" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_a_74" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ singleLetter: String" vertex="1">
+          <mxGeometry height="22" width="250" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_div_75" parent="dow_63" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="250" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="dow_m_empty_76" parent="dow_63" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="18" width="250" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_77" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" value="&lt;&lt;enumeration, String&gt;&gt; MealType" vertex="1">
+          <mxGeometry height="172" width="250" x="1310" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_a_78" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="breakfast = &quot;Breakfast&quot;" vertex="1">
+          <mxGeometry height="22" width="250" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_a_79" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="lunch = &quot;Lunch&quot;" vertex="1">
+          <mxGeometry height="22" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_a_80" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="dinner = &quot;Dinner&quot;" vertex="1">
+          <mxGeometry height="22" width="250" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_a_81" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ id: String" vertex="1">
+          <mxGeometry height="22" width="250" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_a_82" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ sortOrder: Int" vertex="1">
+          <mxGeometry height="22" width="250" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_div_83" parent="mt_77" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="6" width="250" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="mt_m_empty_84" parent="mt_77" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="18" width="250" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_85" edge="1" parent="1" source="mc_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#000000;" target="recipe_7" value="persists">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_86" connectable="0" parent="rel_85" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_87" connectable="0" parent="rel_85" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_88" edge="1" parent="1" source="mplvm_16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamond;startFill=1;endArrow=open;endFill=0;strokeColor=#000000;" target="mealplan_39" value="mealPlans (in-memory)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_89" connectable="0" parent="rel_88" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_90" connectable="0" parent="rel_88" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_91" edge="1" parent="1" source="nmpvm_22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#000000;" target="mealplan_39" value="builds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_92" edge="1" parent="1" source="mealplan_39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamond;startFill=1;endArrow=open;endFill=0;strokeColor=#000000;" target="dms_49" value="schedules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_93" connectable="0" parent="rel_92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_94" connectable="0" parent="rel_92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_95" edge="1" parent="1" source="dms_49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=diamond;startFill=1;endArrow=open;endFill=0;strokeColor=#000000;" target="meal_57" value="meals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_96" connectable="0" parent="rel_95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_97" connectable="0" parent="rel_95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_98" edge="1" parent="1" source="dms_49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#000000;" target="dow_63" value="day">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_99" connectable="0" parent="rel_98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_100" connectable="0" parent="rel_98" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_101" edge="1" parent="1" source="meal_57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeColor=#000000;" target="mt_77" value="type">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1_102" connectable="0" parent="rel_101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2_103" connectable="0" parent="rel_101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" y="-12" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
