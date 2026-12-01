@@ -11,6 +11,7 @@ struct NewMealPlanView: View {
             Form {
                 Section("Plan Name") {
                     TextField("e.g., Week 1 Meal Plan", text: $viewModel.planName)
+                        .foregroundStyle(Color("Text"))
                 }
 
                 Section {
@@ -55,12 +56,14 @@ struct NewMealPlanView: View {
                                 HStack(spacing: 12) {
                                     Text(mealType.rawValue)
                                         .fontWeight(.medium)
+                                        .foregroundStyle(Color("Text"))
                                         .frame(width: 85, alignment: .leading)
 
                                     TextField(
                                         "Enter recipe name",
                                         text: viewModel.recipeNameBinding(for: mealType, on: day)
                                     )
+                                    .foregroundStyle(Color("Text"))
                                 }
                             }
                         } header: {
@@ -76,6 +79,8 @@ struct NewMealPlanView: View {
                     }
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(Color("Background"))
             .navigationTitle("New Meal Plan")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -90,6 +95,9 @@ struct NewMealPlanView: View {
                         onSave(newPlan)
                         dismiss()
                     }
+                    .buttonStyle(.glassProminent)
+                    .tint(Color("SageGreen"))
+                    .foregroundStyle(Color.white)
                     .disabled(!viewModel.canSave)
                 }
             }

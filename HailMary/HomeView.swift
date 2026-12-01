@@ -35,6 +35,7 @@ struct HomeView: View {
                 }
                 .padding()
             }
+            .background(Color("Background"))
             .navigationTitle("Home")
         }
     }
@@ -47,10 +48,10 @@ private struct RecipeOfTheDayCard: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 6) {
                 Image(systemName: "sparkles")
-                    .foregroundStyle(Color.accentColor)
+                    .foregroundStyle(Color("SageGreen"))
                 Text("Recipe of the Day")
                     .font(.subheadline.weight(.semibold))
-                    .foregroundStyle(Color.accentColor)
+                    .foregroundStyle(Color("SageGreen"))
                 Spacer()
                 Image(systemName: "chevron.right")
                     .font(.caption.weight(.semibold))
@@ -59,7 +60,7 @@ private struct RecipeOfTheDayCard: View {
 
             Text(recipe.title)
                 .font(.title2.bold())
-                .foregroundStyle(.primary)
+                .foregroundStyle(Color("Text"))
                 .multilineTextAlignment(.leading)
 
             if !recipe.notes.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
@@ -79,8 +80,9 @@ private struct RecipeOfTheDayCard: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemBackground))
+        .background(Color.white)
         .clipShape(RoundedRectangle(cornerRadius: 16))
+        .shadow(color: Color.black.opacity(0.05), radius: 5, x: 0, y: 3)
     }
 }
 
@@ -89,10 +91,11 @@ private struct EmptyRecipeOfTheDayCard: View {
         VStack(alignment: .leading, spacing: 8) {
             Label("Recipe of the Day", systemImage: "sparkles")
                 .font(.subheadline.weight(.semibold))
-                .foregroundStyle(Color.accentColor)
+                .foregroundStyle(Color("SageGreen"))
 
             Text("No Saved Recipes Yet")
                 .font(.headline)
+                .foregroundStyle(Color("Text"))
 
             Text("Add a recipe in the Recipes tab and it will be featured here.")
                 .font(.subheadline)
@@ -100,8 +103,10 @@ private struct EmptyRecipeOfTheDayCard: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemBackground))
+        .background(Color.white)
         .clipShape(RoundedRectangle(cornerRadius: 16))
+        .shadow(color: Color.black.opacity(0.05), radius: 5, x: 0, y: 3)
+        
     }
 }
 
